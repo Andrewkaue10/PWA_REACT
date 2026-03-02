@@ -1,1 +1,1 @@
-# PWA_REACT
+Esse projeto se resume a um site que foi criado para testar as funcionalidades de uma api pública e as de um PWA(Progressive Web App) que é uma tecnologia que da para você baixar o appe via webb ára o celular.
